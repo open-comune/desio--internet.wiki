@@ -17,4 +17,7 @@ Chiunque può avanzare una proposta e contribuire alle proposte pre-esistenti.
 
 ## Proposte
 
-- [PremoBox](https://github.com/open-comune/desio--internet/wiki/%5BProposta%5D-PremoBox)
+- [PremoBox](https://github.com/open-comune/desio--internet/issues/15)
+- [TreeWifi](https://github.com/open-comune/desio--internet/issues/14)
+- [Soluzione "pro" basata su Access Point Aruba 270](https://github.com/open-comune/desio--internet/issues/16)
+- [rete di Access Point TP-LINK CPE210](https://github.com/open-comune/desio--internet/issues/17)
