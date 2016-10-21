@@ -21,3 +21,7 @@ Chiunque può avanzare una proposta e contribuire alle proposte pre-esistenti.
 - [TreeWifi](https://github.com/open-comune/desio--internet/issues/14)
 - [Soluzione "pro" basata su Access Point Aruba 270](https://github.com/open-comune/desio--internet/issues/16)
 - [rete di Access Point TP-LINK CPE210](https://github.com/open-comune/desio--internet/issues/17)
+
+## Notizie
+
+[Wi-Fi a Lissone: la Città è in rete, connessione wireless già attiva in tutte le scuole](http://www.comune.lissone.mb.it/Wi-Fi-a-Lissone-la-Citta-in-rete)
