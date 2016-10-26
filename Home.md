@@ -24,4 +24,5 @@ Chiunque può avanzare una proposta e contribuire alle proposte pre-esistenti.
 
 ## Notizie
 
-[Wi-Fi a Lissone: la Città è in rete, connessione wireless già attiva in tutte le scuole](http://www.comune.lissone.mb.it/Wi-Fi-a-Lissone-la-Citta-in-rete)
+- [A Lissone arriva il free wi-fi](http://www.brianzapiu.it/a-lissone-arriva-il-free-wi-fi/)
+- [Wi-Fi a Lissone: la Città è in rete, connessione wireless già attiva in tutte le scuole](http://www.comune.lissone.mb.it/Wi-Fi-a-Lissone-la-Citta-in-rete)
